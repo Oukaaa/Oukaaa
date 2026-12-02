@@ -12,7 +12,7 @@
 
 ### 🪻 About me
 
-I a **Geography** student at **Universidad Nacional de Colombia** (previously at **UPN**), currently building my path toward **Computer Science**. 
+**Geography**  at **Universidad Nacional de Colombia** (previously at **UPN**), currently building my path toward **Computer Science**. 
 
 * 🐧 **OS:**  **Linux Bazzite** 
 
