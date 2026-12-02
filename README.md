@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&style=italic&size=24&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Am+I+worth+it%3F;%23UNAL+%E2%80%A2+Geography;Future+Computer+Science;Viva+Bazzite" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&style=italic&size=24&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=PISTO%2C+PEDAS%2C+CHING%C3%93N;Am+I+worth+it%3F;%23UNAL+%E2%80%A2+Geography;Future+Computer+Science;Viva+Bazzite" alt="Typing SVG" />
   </a>
 </div>
 
